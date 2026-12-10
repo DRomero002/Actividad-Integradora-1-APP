@@ -1,11 +1,11 @@
 {
-    "name": "actividad_integradora_app",
-    "short_name": "actividad_integradora_app",
+    "name": "Explorador Dragon Ball",
+    "short_name": "DB Explorador",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Explorador de personajes, planetas y transformaciones de Dragon Ball.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
